@@ -1,0 +1,15 @@
+Host Machine is Little Endian
+
+Original number: 305419896
+Bytes of the number (in memory order):
+Byte 0: 78
+Byte 1: 56
+Byte 2: 34
+Byte 3: 12
+
+Converted number (Endianness swapped): 2018915346
+Bytes of the number (in memory order):
+Byte 0: 12
+Byte 1: 34
+Byte 2: 56
+Byte 3: 78
